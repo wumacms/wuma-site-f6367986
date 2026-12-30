@@ -1,0 +1,208 @@
+<!doctype html>
+<html>
+ <head>
+  <meta charset="UTF-8">
+  <title>菜单与会员</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"><!-- 强制浏览器不缓存 HTML 主页面 -->
+  <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+  <meta http-equiv="Pragma" content="no-cache">
+  <meta http-equiv="Expires" content="0">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+      tailwind.config = {
+        darkMode: 'class'
+      }
+    </script>
+  <style>body { margin: 0; padding: 0; min-height: 100vh; }</style>
+ </head>
+ <body>
+  <div id="app">
+   <nav class="border-b border-yellow-300/20 sticky top-0 z-50" style="background-color: #000000;">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+     <div class="flex justify-between items-center h-20">
+      <div class="flex items-center gap-2">
+       <a href="index.html?t=1798595493071" class="flex items-center gap-2">
+        <div class="text-4xl filter drop-shadow-lg">
+         麦
+        </div><span class="text-2xl font-black tracking-tight text-yellow-300">MALTWAVE</span> </a>
+      </div>
+      <div class="hidden md:flex space-x-8 text-sm font-medium">
+       <div class="relative group h-20 flex items-center">
+        <a href="index.html?t=1798595493071" class="text-gray-300 hover:text-yellow-300 transition flex items-center gap-1"> 首页 </a>
+       </div>
+       <div class="relative group h-20 flex items-center">
+        <a href="menu.html?t=1798595493071" class="text-yellow-300 hover:text-yellow-300 transition flex items-center gap-1"> 菜单与会员 </a>
+       </div>
+       <div class="relative group h-20 flex items-center">
+        <a href="story.html?t=1798595493071" class="text-gray-300 hover:text-yellow-300 transition flex items-center gap-1"> 品牌故事 </a>
+       </div>
+       <div class="relative group h-20 flex items-center">
+        <a href="stores.html?t=1798595493071" class="text-gray-300 hover:text-yellow-300 transition flex items-center gap-1"> 门店与联系 </a>
+       </div>
+      </div>
+      <div class="flex items-center gap-4">
+       <a href="menu.html?t=1798595493071" target="_self" class="bg-yellow-300 text-black px-6 py-2.5 rounded-full font-bold text-sm hover:bg-yellow-200 transition shadow-lg shadow-yellow-300/30"> 查看菜单 </a>
+      </div>
+     </div>
+    </div>
+   </nav>
+   <main>
+    <section class="relative text-white overflow-hidden" style="background-color: #09090b;">
+     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 md:py-28">
+      <div class="grid md:grid-cols-2 gap-12 items-center">
+       <div class="space-y-6">
+        <h1 class="text-5xl md:text-6xl font-black leading-tight"><span class="text-yellow-300">今日菜单</span><br>
+         从经典到当季限定</h1>
+        <p class="text-xl text-gray-300 max-w-lg">意式、手冲、冷萃与烘焙小点，门店每日轮换当季豆单；会员订阅可享每月新鲜豆或到店饮品权益。</p>
+        <p class="text-gray-400 text-sm">意式经典 · 手冲单品 · 烘焙小点</p>
+        <div class="flex flex-wrap gap-4 pt-4">
+         <a href="stores.html?t=1798595493071" target="_self" class="bg-yellow-300 text-black shadow-xl shadow-yellow-300/40 hover:bg-yellow-200 px-8 py-4 rounded-full font-bold text-lg transition duration-200"> 查找附近门店 </a> <a href="story.html?t=1798595493071" target="_self" class="border-2 border-yellow-300 text-yellow-300 hover:bg-yellow-300 hover:text-black px-8 py-4 rounded-full font-bold text-lg transition duration-200"> 了解品牌故事 </a>
+        </div>
+       </div>
+       <div class="relative">
+        <img class="rounded-3xl border-4 border-yellow-300/30 shadow-2xl w-full h-auto" src="assets/images/9fd6cad3_photo-1495474472287-4d71bcdd2085.jpg" alt="麦浪咖啡菜单">
+       </div>
+      </div>
+     </div>
+    </section>
+    <section class="py-20" style="background-color: #000000;">
+     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center mb-12">
+       <h2 class="text-3xl md:text-4xl font-black text-yellow-300">菜单速览</h2>
+       <p class="text-gray-400 text-lg mt-2">门店供应会随季节与豆单略有调整，以现场为准</p>
+      </div>
+      <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+       <div class="bg-zinc-900 p-6 rounded-3xl border border-yellow-300/20">
+        <div class="text-5xl mb-3">
+         ☕
+        </div>
+        <h3 class="text-xl font-bold text-yellow-300">意式与奶咖</h3>
+        <p class="text-gray-400 text-sm">晨雾拼配浓缩、拿铁、澳白与燕麦拿铁，甜感平衡不腻口。</p>
+       </div>
+       <div class="bg-zinc-900 p-6 rounded-3xl border border-yellow-300/20">
+        <div class="text-5xl mb-3">
+         🌊
+        </div>
+        <h3 class="text-xl font-bold text-yellow-300">手冲单品</h3>
+        <p class="text-gray-400 text-sm">每周更新 2-3 支单一产区豆，支持杯测与冲煮咨询。</p>
+       </div>
+       <div class="bg-zinc-900 p-6 rounded-3xl border border-yellow-300/20">
+        <div class="text-5xl mb-3">
+         🧊
+        </div>
+        <h3 class="text-xl font-bold text-yellow-300">冷萃与特调</h3>
+        <p class="text-gray-400 text-sm">12 小时慢萃冷萃，搭配当季水果与气泡的清爽特调。</p>
+       </div>
+       <div class="bg-zinc-900 p-6 rounded-3xl border border-yellow-300/20">
+        <div class="text-5xl mb-3">
+         🥐
+        </div>
+        <h3 class="text-xl font-bold text-yellow-300">烘焙小点</h3>
+        <p class="text-gray-400 text-sm">每日现烤可颂、司康与巴斯克，和咖啡一起组成刚刚好的早餐。</p>
+       </div>
+      </div>
+     </div>
+    </section>
+    <section class="py-20" style="background-color: #000000;">
+     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col md:flex-row items-center gap-12">
+       <div class="md:w-1/2">
+        <img class="rounded-3xl border-4 border-yellow-300/40 shadow-2xl" src="assets/images/9fd6cad3_photo-1495474472287-4d71bcdd2085.jpg" alt="本周豆单速览">
+       </div>
+       <div class="md:w-1/2 space-y-5">
+        <h2 class="text-4xl font-black text-yellow-300">本周豆单速览</h2>
+        <p class="text-gray-300 text-lg">晨雾拼配（中浅烘）：柑橘 / 焦糖 / 坚果；花屿日晒（浅烘）：白花 / 白桃 / 蜂蜜；夜航深烘（深烘）：黑巧 / 烤榛果 / 奶油。</p>
+        <div class="flex flex-wrap gap-3 pt-2">
+         <span class="bg-yellow-300/20 text-yellow-300 px-4 py-2 rounded-full text-sm font-bold border border-yellow-300">晨雾拼配</span> <span class="bg-yellow-300/20 text-yellow-300 px-4 py-2 rounded-full text-sm font-bold border border-yellow-300">花屿日晒</span> <span class="bg-yellow-300/20 text-yellow-300 px-4 py-2 rounded-full text-sm font-bold border border-yellow-300">夜航深烘</span>
+        </div>
+       </div>
+      </div>
+     </div>
+    </section>
+    <section class="py-20" style="background-color: #09090b;">
+     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col md:flex-row-reverse items-center gap-12">
+       <div class="md:w-1/2">
+        <img class="rounded-3xl border-4 border-yellow-300/40 shadow-2xl" src="assets/images/735a448_photo-1487958449943-2429e8be8625.jpg" alt="每日现烤的烘焙小点">
+       </div>
+       <div class="md:w-1/2 space-y-5">
+        <h2 class="text-4xl font-black text-yellow-300">每日现烤的烘焙小点</h2>
+        <p class="text-gray-300 text-lg">每天上午 10 点和下午 2 点两批现烤，推荐搭配美式或拿铁。数量有限，售完会尽快补烤，也支持到店前预留。</p>
+        <div class="flex gap-2">
+         <span class="text-yellow-300 font-bold text-sm bg-black border border-yellow-300 px-4 py-2 rounded-full">现烤可颂</span> <span class="text-yellow-300 font-bold text-sm bg-black border border-yellow-300 px-4 py-2 rounded-full">巴斯克</span> <span class="text-yellow-300 font-bold text-sm bg-black border border-yellow-300 px-4 py-2 rounded-full">每日两批</span>
+        </div>
+       </div>
+      </div>
+     </div>
+    </section>
+    <section class="py-20" style="background-color: #fde047;">
+     <div class="max-w-3xl mx-auto text-center px-4">
+      <h2 class="text-4xl md:text-5xl font-black text-black mb-4">会员订阅，每月把新鲜豆子送到家</h2>
+      <p class="text-lg text-black/80 mb-8">单月、季度与月度订阅计划，支持门店自提或配送；新会员首杯半价。</p>
+      <div class="flex flex-wrap gap-4 justify-center">
+       <a href="stores.html?t=1798595493071" target="_self" class="bg-black text-yellow-300 shadow-2xl hover:bg-zinc-900 px-10 py-4 rounded-full font-bold text-xl transition"> 到店咨询会员 </a> <a href="stores.html?t=1798595493071" target="_self" class="bg-transparent border-4 border-black text-black hover:bg-black hover:text-yellow-300 px-10 py-4 rounded-full font-bold text-xl transition"> 查看门店信息 </a>
+      </div>
+     </div>
+    </section>
+    <section class="py-20" style="background-color: #000000;">
+     <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+      <h2 class="text-3xl font-black text-center text-yellow-300 mb-10">点单常见问题</h2>
+      <div class="space-y-4">
+       <div class="border border-yellow-300/30 rounded-2xl p-5">
+        <h3 class="font-bold text-white text-lg">可以要求调整甜度吗？</h3>
+        <p class="text-gray-400 mt-1">可以。大部分奶咖与特调可调整糖浆用量，点单时告诉咖啡师即可。</p>
+       </div>
+       <div class="border border-yellow-300/30 rounded-2xl p-5">
+        <h3 class="font-bold text-white text-lg">自带杯有优惠吗？</h3>
+        <p class="text-gray-400 mt-1">有。自带杯到店购买饮品可享每杯立减优惠，具体以门店公示为准。</p>
+       </div>
+       <div class="border border-yellow-300/30 rounded-2xl p-5">
+        <h3 class="font-bold text-white text-lg">豆子可以代磨吗？</h3>
+        <p class="text-gray-400 mt-1">可以。购买整豆时可备注冲煮方式，我们会按手冲、意式或冷萃建议研磨度代磨。</p>
+       </div>
+       <div class="border border-yellow-300/30 rounded-2xl p-5">
+        <h3 class="font-bold text-white text-lg">会员权益可以在所有门店使用吗？</h3>
+        <p class="text-gray-400 mt-1">会员到店权益与订阅配送适用于所有直营门店，具体以会员页面说明为准。</p>
+       </div>
+      </div>
+     </div>
+    </section>
+   </main>
+   <footer class="border-t border-yellow-300/30 pt-16 pb-8" style="background-color: #000000;">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+     <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-8">
+      <div class="lg:col-span-2">
+       <div class="flex items-center gap-2 mb-4">
+        <span class="text-4xl">麦</span> <span class="text-2xl font-black text-yellow-300">MALTWAVE</span>
+       </div>
+       <p class="text-gray-400 text-sm max-w-xs">社区精品咖啡与自烘焙工坊 · 把日常烘成一杯好咖啡</p>
+       <p class="text-gray-500 text-xs mt-4">© 2026 麦浪咖啡烘焙有限公司 保留所有权利</p>
+      </div>
+      <div>
+       <h4 class="text-yellow-300 font-bold mb-4">门店地址</h4>
+       <p class="text-gray-400 text-sm">上海静安 · 愚园路 88 号（示例）<br>
+        上海徐汇 · 安福路 26 号（示例）<br>
+        杭州西湖 · 南山路 19 号（示例）<br></p>
+      </div>
+      <div>
+       <h4 class="text-yellow-300 font-bold mb-4">联系我们</h4>
+       <p class="text-gray-400 text-sm">合作咨询：hello@maltwave-demo.cn<br>
+        烘焙工坊：roastery@maltwave-demo.cn<br>
+        客服时间：09:00-21:00<br></p>
+      </div>
+      <div>
+       <h4 class="text-yellow-300 font-bold mb-4">小程序</h4>
+       <div class="bg-zinc-900 p-3 rounded-xl inline-block border border-yellow-300/40">
+        <img src="assets/images/aecbcd87_photo-1599305445671-ac291c95aaa9.jpg" class="w-24 h-24 rounded-lg grayscale" alt="小程序">
+       </div>
+       <p class="text-gray-500 text-xs mt-2">扫码点单 领取新人券</p>
+      </div>
+     </div>
+     <div class="text-center text-gray-600 text-sm border-t border-yellow-300/20 mt-12 pt-6">
+      Have a warm cup today.
+     </div>
+    </div>
+   </footer>
+  </div>
+ </body>
+</html>
