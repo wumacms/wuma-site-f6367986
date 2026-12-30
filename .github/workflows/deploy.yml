@@ -1,5 +1,10 @@
 name: Sync Remote Assets
-on: [push]
+on:
+  push:
+    # 避免绑定/解绑域名仅变更 CNAME 或同步工作流时触发资源同步，进而产生第二次 Pages 部署
+    paths-ignore:
+      - 'CNAME'
+      - '.github/workflows/deploy.yml'
 
 # 必须显式声明写权限，否则自带的 GITHUB_TOKEN 无法推送到 gh-pages 分支（会导致 git exit code 128）
 permissions:
